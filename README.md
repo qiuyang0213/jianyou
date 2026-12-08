@@ -90,21 +90,17 @@
 
 ## 截图预览
 
-
-
 <div align="center">
-  <img src="./Screenshot_2026-12-09-06-55-50-198_com.jianqi.offline-edit.jpg" width="32%">
-  <img src="./Screenshot_2026-12-09-06-55-33-730_com.jianqi.offline.jpg" width="32%">
-  <img src="./Screenshot_2026-12-09-06-55-38-092_com.jianqi.offline-edit.jpg" width="32%">
+  <img src="./Screenshot_2026-12-09-06-55-50-198_com.jianqi.offline-edit.jpg" width="32%" alt="简游游戏截图">
+  <img src="./Screenshot_2026-12-09-06-55-59-100_com.jianqi.offline-edit.jpg" width="32%" alt="简游游戏截图">
+  <img src="./Screenshot_2026-12-09-06-55-38-092_com.jianqi.offline-edit.jpg" width="32%" alt="简游游戏截图">
 </div>
 
 <div align="center">
-  <img src="./Screenshot_2026-12-09-06-55-59-100_com.jianqi.offline-edit.jpg" width="48%">
-  <img src="./Screenshot_2026-12-09-06-56-16-654_com.jianqi.offline-edit.jpg" width="48%">
-  <img src="./Screenshot_2026-12-09-06-56-31-717_com.jianqi.offline-edit.jpg" width="48%">
-  <img src="./Screenshot_2026-12-09-06-57-01-231_com.jianqi.offline-edit.jpg" width="48%">
+  <img src="./Screenshot_2026-12-09-06-56-16-654_com.jianqi.offline-edit.jpg" width="32%" alt="简游游戏截图">
+  <img src="./Screenshot_2026-12-09-06-56-31-717_com.jianqi.offline-edit.jpg" width="32%" alt="简游游戏截图">
+  <img src="./cuboid-portrait.jpg" width="32%" alt="简游游戏截图">
 </div>
-
 
 ---
 
