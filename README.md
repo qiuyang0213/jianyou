@@ -90,13 +90,12 @@
 
 ## 截图预览
 
-2026-12-09-06-55-50-198_com.jianqi.offline-edit.jpg
 
-2026-12-09-06-55-38-092_com.jianqi.offline-edit.jpg
-
-2026-12-09-06-55-33-730_com.jianqi.offline.jpg
-
-2026-12-09-06-56-31-717_com.jianqi.offline-edit.jpg
+<div align="center">
+  <img src="./2026-12-09-06-55-50-198_com.jianqi.offline-edit.jpg" width="48%">
+  <img src="./2026-12-09-06-55-38-092_com.jianqi.offline-edit.jpg" width="48%">
+  <img src="./2026-12-09-06-55-33-730_com.jianqi.offline.jpg" width="48%">
+</div>
 
 ---
 
