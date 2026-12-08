@@ -23,6 +23,22 @@
 
 ---
 
+## English · About JianYou
+
+**JianYou is a lightweight collection of classic and original casual games for Android.** Enjoy traditional board games, card games and relaxing puzzles entirely offline.
+
+- No internet connection required, no ads and no mandatory payments.
+- Classic Chinese chess (Xiangqi), Go, Mahjong, Dou Dizhu, Chifeng Duidiao, solitaire and more.
+- Original sliding-block puzzles, rolling-block challenges and other casual games.
+- Beautiful themes, intuitive controls and quick access to games.
+- Supports Android 8.0 and above.
+
+**[Download the latest Android APK](https://github.com/qiuyang0213/jianyou/releases/latest/download/JianYou.apk)** · [All releases](https://github.com/qiuyang0213/jianyou/releases)
+
+This repository is the official distribution and feedback page. JianYou is proprietary software; its source code is not published.
+
+---
+
 ## 核心特色
 
 - 纯本地运行，无需联网
