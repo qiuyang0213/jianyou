@@ -3,11 +3,11 @@
 
 # 简游 JianYou
 
-**经典与原创休闲游戏合集**
+**安卓离线小游戏合集：果冻碰碰、斗地主、象棋和更多**
 
-纯本地 · 无联网依赖 · 无广告 · 无强制付费
+无需登录 · 无广告 · 无强制付费 · 支持 Android 8.0 及以上
 
-[前往最新版发布页](https://github.com/qiuyang0213/jianyou/releases/latest) · [查看所有版本](https://github.com/qiuyang0213/jianyou/releases) · [项目主页](https://github.com/qiuyang0213/jianyou)
+[下载安卓版（进入发布页后点 APK）](https://github.com/qiuyang0213/jianyou/releases/latest) · [查看所有版本](https://github.com/qiuyang0213/jianyou/releases) · [项目主页](https://github.com/qiuyang0213/jianyou)
 
 </div>
 
@@ -61,6 +61,8 @@ This repository is the official distribution and feedback page. JianYou is propr
 - 麻将
 - 益智与轻度休闲小游戏
 - 持续扩展中的原创玩法
+
+第一次玩，可以先试试益智玩法「果冻碰碰」；想玩熟悉的棋牌，可以从单机斗地主、象棋或麻将开始。
 
 > 实际游戏内容请以当前版本为准。
 
