@@ -7,7 +7,7 @@
 
 纯本地 · 无联网依赖 · 无广告 · 无强制付费
 
-[下载最新 APK](https://github.com/qiuyang0213/jianyou/releases/latest/download/JianYou.apk) · [查看所有版本](https://github.com/qiuyang0213/jianyou/releases) · [项目主页](https://github.com/qiuyang0213/jianyou)
+[前往最新版发布页](https://github.com/qiuyang0213/jianyou/releases/latest) · [查看所有版本](https://github.com/qiuyang0213/jianyou/releases) · [项目主页](https://github.com/qiuyang0213/jianyou)
 
 </div>
 
@@ -33,7 +33,7 @@
 - Beautiful themes, intuitive controls and quick access to games.
 - Supports Android 8.0 and above.
 
-**[Download the latest Android APK](https://github.com/qiuyang0213/jianyou/releases/latest/download/JianYou.apk)** · [All releases](https://github.com/qiuyang0213/jianyou/releases)
+**[Latest Android release](https://github.com/qiuyang0213/jianyou/releases/latest)** · [All releases](https://github.com/qiuyang0213/jianyou/releases)
 
 This repository is the official distribution and feedback page. JianYou is proprietary software; its source code is not published.
 
@@ -80,7 +80,7 @@ This repository is the official distribution and feedback page. JianYou is propr
 ## 下载方式
 
 ### 最新正式版
-- [点击下载 JianYou.apk](https://github.com/qiuyang0213/jianyou/releases/latest/download/JianYou.apk)
+- [打开最新版发布页](https://github.com/qiuyang0213/jianyou/releases/latest)，在 Assets（附件）中下载 `.apk` 安装包。
 
 ### 历史版本
 - [查看全部 Releases](https://github.com/qiuyang0213/jianyou/releases)
@@ -89,7 +89,7 @@ This repository is the official distribution and feedback page. JianYou is propr
 
 ## 安装说明
 
-1. 下载 `JianYou.apk`
+1. 从最新版发布页的 Assets（附件）下载 `.apk` 安装包
 2. 在 Android 设备上打开安装包
 3. 如系统提示，请允许安装未知来源应用
 4. 安装完成后即可开始使用
@@ -98,9 +98,7 @@ This repository is the official distribution and feedback page. JianYou is propr
 
 ## 当前版本
 
-**最新版本：1.31.44**
-
-如后续发布新版本，本仓库的 Releases 页面会持续更新。
+当前公开版本和更新说明以[最新版发布页](https://github.com/qiuyang0213/jianyou/releases/latest)为准。
 
 ---
 
