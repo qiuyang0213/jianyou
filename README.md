@@ -2,7 +2,7 @@
 
 斗地主、麻将、象棋，或者一局方块逃脱。没网也能玩，不用登录，没有广告，也不强制付费。
 
-**[直接下载 Android 安装包 · v1.32.11](https://github.com/qiuyang0213/jianyou/releases/download/v1.32.11/JianYou-1.32.11.apk)**（约 11 MB，Android 8.0 及以上）  
+**[直接下载 Android 安装包 · v1.32.11](https://github.com/qiuyang0213/jianyou/releases/download/v1.32.11/JianYou-1.32.11.apk)**（约 13 MB，Android 8.0 及以上）  
 [查看最新发布与更新说明](https://github.com/qiuyang0213/jianyou/releases/latest) · [反馈安装或玩法问题](https://github.com/qiuyang0213/jianyou/issues)
 
 <div align="center">
