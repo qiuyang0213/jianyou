@@ -1,14 +1,14 @@
-# jianyou
+# 简游 · 安卓离线休闲游戏合集
+
+斗地主、麻将、象棋，或者一局方块逃脱。没网也能玩，不用登录，没有广告，也不强制付费。
+
+**[直接下载 Android 安装包 · v1.32.11](https://github.com/qiuyang0213/jianyou/releases/download/v1.32.11/JianYou-1.32.11.apk)**（约 11 MB，Android 8.0 及以上）  
+[查看最新发布与更新说明](https://github.com/qiuyang0213/jianyou/releases/latest) · [反馈安装或玩法问题](https://github.com/qiuyang0213/jianyou/issues)
+
 <div align="center">
-
-# 简游 JianYou
-
-**安卓离线小游戏合集：果冻碰碰、斗地主、象棋和更多**
-
-无需登录 · 无广告 · 无强制付费 · 支持 Android 8.0 及以上
-
-[下载安卓版（进入发布页后点 APK）](https://github.com/qiuyang0213/jianyou/releases/latest) · [查看所有版本](https://github.com/qiuyang0213/jianyou/releases) · [项目主页](https://github.com/qiuyang0213/jianyou)
-
+  <img src="./Screenshot_2026-12-09-06-55-50-198_com.jianqi.offline-edit.jpg" width="32%" alt="简游游戏截图">
+  <img src="./Screenshot_2026-12-09-06-55-59-100_com.jianqi.offline-edit.jpg" width="32%" alt="简游游戏截图">
+  <img src="./Screenshot_2026-12-09-06-55-38-092_com.jianqi.offline-edit.jpg" width="32%" alt="简游游戏截图">
 </div>
 
 ---
@@ -82,7 +82,8 @@ This repository is the official distribution and feedback page. JianYou is propr
 ## 下载方式
 
 ### 最新正式版
-- [打开最新版发布页](https://github.com/qiuyang0213/jianyou/releases/latest)，在 Assets（附件）中下载 `.apk` 安装包。
+- [直接下载 JianYou-1.32.11.apk](https://github.com/qiuyang0213/jianyou/releases/download/v1.32.11/JianYou-1.32.11.apk)。
+- 之后如有新版本，请看[最新版发布页](https://github.com/qiuyang0213/jianyou/releases/latest)，在 Assets（附件）中选择 `.apk`，无需下载 Source code。
 
 ### 历史版本
 - [查看全部 Releases](https://github.com/qiuyang0213/jianyou/releases)
@@ -105,12 +106,6 @@ This repository is the official distribution and feedback page. JianYou is propr
 ---
 
 ## 截图预览
-
-<div align="center">
-  <img src="./Screenshot_2026-12-09-06-55-50-198_com.jianqi.offline-edit.jpg" width="32%" alt="简游游戏截图">
-  <img src="./Screenshot_2026-12-09-06-55-59-100_com.jianqi.offline-edit.jpg" width="32%" alt="简游游戏截图">
-  <img src="./Screenshot_2026-12-09-06-55-38-092_com.jianqi.offline-edit.jpg" width="32%" alt="简游游戏截图">
-</div>
 
 <div align="center">
   <img src="./Screenshot_2026-12-09-06-56-16-654_com.jianqi.offline-edit.jpg" width="32%" alt="简游游戏截图">
