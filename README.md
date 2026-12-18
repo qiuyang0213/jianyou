@@ -2,7 +2,8 @@
 
 斗地主、麻将、象棋，或者一局方块逃脱。没网也能玩，不用登录，没有广告，也不强制付费。
 
-**[直接下载 Android 安装包 · v1.32.60](https://github.com/qiuyang0213/jianyou/releases/download/v1.32.60/JianYou-1.32.60.apk)**（约 13 MB，Android 8.0 及以上）  
+**[下载单机版 1.32.67](https://github.com/qiuyang0213/jianyou/releases/download/v1.32.67/JianYou-Offline-1.32.67.apk)** · **[下载局域网联机版 1.32.59-lan.28](https://github.com/qiuyang0213/jianyou/releases/download/v1.32.67/JianYou-LAN-1.32.59-lan.28.apk)**  
+Android 8.0 及以上。联机需在同一 Wi-Fi 下，可与单机版同时安装。  
 [查看最新发布与更新说明](https://github.com/qiuyang0213/jianyou/releases/latest) · [反馈安装或玩法问题](https://github.com/qiuyang0213/jianyou/issues)
 
 <div align="center">
@@ -82,7 +83,8 @@ This repository is the official distribution and feedback page. JianYou is propr
 ## 下载方式
 
 ### 最新正式版
-- [直接下载 JianYou-1.32.60.apk](https://github.com/qiuyang0213/jianyou/releases/download/v1.32.60/JianYou-1.32.60.apk)。
+- [下载单机版 1.32.67](https://github.com/qiuyang0213/jianyou/releases/download/v1.32.67/JianYou-Offline-1.32.67.apk)：离线游玩。
+- [下载局域网联机版 1.32.59-lan.28](https://github.com/qiuyang0213/jianyou/releases/download/v1.32.67/JianYou-LAN-1.32.59-lan.28.apk)：同一 Wi-Fi 下开房对战，可与单机版同时安装。
 - 之后如有新版本，请看[最新版发布页](https://github.com/qiuyang0213/jianyou/releases/latest)，在 Assets（附件）中选择 `.apk`，无需下载 Source code。
 
 ### 历史版本
